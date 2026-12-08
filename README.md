@@ -22,13 +22,13 @@ I'm an **Informatics** student at the **University of Washington** (B.S., expect
 
 ### ✺ Selected work
 
-| Project | What it is | Focus |
-|---|---|---|
-| [**Social Media & Daily Behavior**](https://github.com/Alicia-info/Social_Media_Usage_Analysis) | Explores how age, activity and platform preference shape digital habits | Data analysis · R · Plotly |
-| **Standing Rock** | Puts the human context behind protest data into an interactive timeline | Data visualization · Web design |
-| **Climber Connect** | Makes low-pressure connections at climbing gyms easier | UX research · Contextual inquiry |
-| **Hand off My Planet** | A hand-controlled alien adventure with an AI companion, built at a hackathon (UI & interaction lead) | Interaction design · Unreal Engine |
-| [**Wordplay localization**](https://github.com/Alicia-info/wordplay-localization-Alicia) | Contributed to localizing an accessible, language-inclusive educational programming language | Accessibility · i18n |
+| Project | What it is | Focus | Links |
+|---|---|---|---|
+| [**Hand off My Planet**](https://github.com/FranHoward/Hand-off-My-Planet) | A first-person alien adventure in Unreal Engine with webcam gesture controls and an AI companion (UI & interaction lead, project lead) | Interaction design · Hackathon | [GitHub project](https://github.com/FranHoward/Hand-off-My-Planet) |
+| [**Standing Rock: Data vs. Lived Experience**](https://standingrockalicialiurevised.netlify.app/) | An interactive timeline that places the 2016–17 protest data alongside the lived experiences behind it | Data visualization · Web design | [Interactive project](https://standingrockalicialiurevised.netlify.app/) |
+| [**Climber Connect**](https://view.genially.com/6a23487a19ca5276cc7fd1ed) | A social-matching concept for low-pressure connections at climbing gyms, based on contextual inquiry | UX research · Presentation design | [Interactive presentation](https://view.genially.com/6a23487a19ca5276cc7fd1ed) |
+| [**Social Media & Daily Behavior**](https://socialmediaanalysisalicialiu.netlify.app/) | Explores how age, activity and platform preference shape digital habits | Data analysis · R · Plotly | [Live visualizations](https://socialmediaanalysisalicialiu.netlify.app/) · [Code](https://github.com/Alicia-info/Social_Media_Usage_Analysis) |
+| [**Wordplay localization**](https://github.com/Alicia-info/wordplay-localization-Alicia) | Contributed to localizing an accessible, language-inclusive educational programming language | Accessibility · i18n | [Repo](https://github.com/Alicia-info/wordplay-localization-Alicia) · [wordplay.dev](https://wordplay.dev) |
 
 👉 Case studies are on my [**portfolio**](https://starlit-kashata-e0268a.netlify.app).
 
